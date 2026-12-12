@@ -277,48 +277,17 @@
       </article>
 
       <article class="feature-card">
-        <div class="feature-tag">backend · microservices</div>
-        <h3>Patient Management System</h3>
-        <div class="flow" data-flow="patientmgmt" aria-hidden="true"></div>
-        <p>A hospital backend split into five independent Spring Boot services — patients,
-          appointments, auth, notifications and billing — that talk over REST, gRPC and Kafka.
-          Booking an appointment validates the patient through patient-service, a billing account
-          is opened automatically from a Kafka event, and a notification service stores every
-          domain event it receives. The whole stack — services, Postgres and the message broker —
-          comes up together with Docker Compose.</p>
-        <p class="card-note">Controller → service → repository → mapper across every service,
-          Springdoc/OpenAPI docs and ready-made .http request files.</p>
+        <div class="feature-tag">hackathon · AI</div>
+        <h3>NovaWorks CRM</h3>
+        <div class="flow" data-flow="nova" aria-hidden="true"></div>
+        <p>An AI-powered meeting-to-project manager that transforms client meeting transcripts into
+          structured projects, tasks, owners, deadlines, and estimated hours using Gemini. Includes
+          role-based access control and data validation.</p>
+        <p class="card-note">🥉 3rd Place — The Infinity Hack '26 (80+ teams)</p>
         <ul class="tag-row">
-          <li>Java</li><li>Spring Boot</li><li>gRPC</li><li>Kafka</li><li>JWT</li><li>Docker</li><li>PostgreSQL</li>
+          <li>Gemini</li><li>LLM Integration</li><li>Role-Based Access</li><li>Full-Stack</li>
         </ul>
-        <a href="https://github.com/ghusharibdev/Patient-Management-System" target="_blank" rel="noopener" class="feature-link">View on GitHub ↗</a>
-      </article>
-
-      <article class="feature-card">
-        <div class="feature-tag">devops · CI/CD</div>
-        <h3>University Department Site</h3>
-        <div class="flow" data-flow="department" aria-hidden="true"></div>
-        <p>A fully automated deployment pipeline. Pushing code triggers GitHub Actions to build an
-          Nginx Docker image, push it to the GitHub Container Registry, and deploy it to
-          multi-environment targets.</p>
-        <ul class="tag-row">
-          <li>GitHub Actions</li><li>Docker</li><li>GHCR</li><li>Nginx</li>
-        </ul>
-        <a href="https://github.com/ghusharibdev/university-dept-site" target="_blank" rel="noopener" class="feature-link">View on GitHub ↗</a>
-      </article>
-
-      <article class="feature-card">
-        <div class="feature-tag">real-time · multiplayer</div>
-        <h3>Duel</h3>
-        <div class="flow" data-flow="duel" aria-hidden="true"></div>
-        <p>Live 1v1 trivia duels. You get matched with a random opponent, or invite a friend with a room
-          code, and then you both answer the same questions at the same time. You can see each
-          other's answers, how quickly they answered and the running score update live. Every
-          match counts towards an ELO rating and a global leaderboard.</p>
-        <ul class="tag-row">
-          <li>Flutter</li><li>Firebase</li><li>Firestore</li><li>Riverpod</li><li>Open Trivia DB</li><li>FCM</li>
-        </ul>
-        <a href="https://github.com/ghusharibdev/duel-multiplayer-quiz" target="_blank" rel="noopener" class="feature-link">View on GitHub ↗</a>
+        <a href="https://novaworks-innovators.vercel.app/" target="_blank" rel="noopener" class="feature-link">View Live ↗</a>
       </article>
 
       <article class="feature-card">
@@ -348,31 +317,35 @@
       </article>
 
       <article class="feature-card">
-        <div class="feature-tag">hackathon · AI</div>
-        <h3>NovaWorks CRM</h3>
-        <div class="flow" data-flow="nova" aria-hidden="true"></div>
-        <p>An AI-powered meeting-to-project manager that transforms client meeting transcripts into
-          structured projects, tasks, owners, deadlines, and estimated hours using Gemini. Includes
-          role-based access control and data validation.</p>
-        <p class="card-note">🥉 3rd Place — The Infinity Hack '26 (80+ teams)</p>
+        <div class="feature-tag">backend · microservices</div>
+        <h3>Patient Management System</h3>
+        <div class="flow" data-flow="patientmgmt" aria-hidden="true"></div>
+        <p>A hospital backend split into five independent Spring Boot services — patients,
+          appointments, auth, notifications and billing — that talk over REST, gRPC and Kafka.
+          Booking an appointment validates the patient through patient-service, a billing account
+          is opened automatically from a Kafka event, and a notification service stores every
+          domain event it receives. The whole stack — services, Postgres and the message broker —
+          comes up together with Docker Compose.</p>
+        <p class="card-note">Controller → service → repository → mapper across every service,
+          Springdoc/OpenAPI docs and ready-made .http request files.</p>
         <ul class="tag-row">
-          <li>Gemini</li><li>LLM Integration</li><li>Role-Based Access</li><li>Full-Stack</li>
+          <li>Java</li><li>Spring Boot</li><li>gRPC</li><li>Kafka</li><li>JWT</li><li>Docker</li><li>PostgreSQL</li>
         </ul>
-        <a href="https://novaworks-innovators.vercel.app/" target="_blank" rel="noopener" class="feature-link">View Live ↗</a>
+        <a href="https://github.com/ghusharibdev/Patient-Management-System" target="_blank" rel="noopener" class="feature-link">View on GitHub ↗</a>
       </article>
 
       <article class="feature-card">
-        <div class="feature-tag">offline-first · weather</div>
-        <h3>Climivo</h3>
-        <div class="flow" data-flow="climivo" aria-hidden="true"></div>
-        <p>A weather app that turns forecasts into advice you can actually use — a comfort score for
-          the day, the best time to go outside, what to wear, and travel planning that compares
-          two destinations side by side. It works offline, needs no account, and collects no
-          analytics.</p>
+        <div class="feature-tag">real-time · multiplayer</div>
+        <h3>Duel</h3>
+        <div class="flow" data-flow="duel" aria-hidden="true"></div>
+        <p>Live 1v1 trivia duels. You get matched with a random opponent, or invite a friend with a room
+          code, and then you both answer the same questions at the same time. You can see each
+          other's answers, how quickly they answered and the running score update live. Every
+          match counts towards an ELO rating and a global leaderboard.</p>
         <ul class="tag-row">
-          <li>Flutter</li><li>Visual Crossing API</li><li>Offline-first</li><li>On-device alerts</li>
+          <li>Flutter</li><li>Firebase</li><li>Firestore</li><li>Riverpod</li><li>Open Trivia DB</li><li>FCM</li>
         </ul>
-        <a href="https://play.google.com/store/apps/details?id=com.app.climivo&pcampaignid=web_share" target="_blank" rel="noopener" class="feature-link">Live on Google Play ↗</a>
+        <a href="https://github.com/ghusharibdev/duel-multiplayer-quiz" target="_blank" rel="noopener" class="feature-link">View on GitHub ↗</a>
       </article>
 
       <article class="feature-card">
@@ -389,21 +362,60 @@
         <a href="https://play.google.com/store/apps/details?id=com.app.rxshield&pcampaignid=web_share" target="_blank" rel="noopener" class="feature-link">Live on Google Play ↗</a>
       </article>
 
+      <article class="feature-card">
+        <div class="feature-tag">mobile · subscriptions</div>
+        <h3>SubsEntry</h3>
+        <div class="flow" data-flow="subsentry" aria-hidden="true"></div>
+        <p>A subscription manager for keeping track of recurring payments. See what renews, when it renews
+          and what it costs you each month across streaming, AI tools and cloud services. It
+          includes a spending dashboard, a Subscription Value Index, budgets, price history and
+          support for multiple currencies. Built at FusionWave (pvt.) Limited.</p>
+        <ul class="tag-row">
+          <li>Flutter</li><li>Firebase</li><li>Material 3</li><li>Charts &amp; analytics</li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.app.subsentry&pcampaignid=web_share" target="_blank" rel="noopener" class="feature-link">Live on Google Play ↗</a>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-tag">offline-first · weather</div>
+        <h3>Climivo</h3>
+        <div class="flow" data-flow="climivo" aria-hidden="true"></div>
+        <p>A weather app that turns forecasts into advice you can actually use — a comfort score for
+          the day, the best time to go outside, what to wear, and travel planning that compares
+          two destinations side by side. It works offline, needs no account, and collects no
+          analytics.</p>
+        <ul class="tag-row">
+          <li>Flutter</li><li>Visual Crossing API</li><li>Offline-first</li><li>On-device alerts</li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.app.climivo&pcampaignid=web_share" target="_blank" rel="noopener" class="feature-link">Live on Google Play ↗</a>
+      </article>
+
     </div>
 
     <div class="work-grid">
 
       <article class="work-card">
-        <h4>SubsEntry</h4>
-        <div class="flow flow--small" data-flow="subsentry" aria-hidden="true"></div>
-        <p>A subscription manager for keeping track of recurring payments. See what renews, when it renews
-          and what it costs you each month across streaming, AI tools and cloud services. It
-          includes a spending dashboard, a Subscription Value Index, budgets, price history and
-          support for multiple currencies. Built at FusionWave (pvt.) Limited.</p>
+        <h4>Job Board Platform</h4>
+        <div class="flow flow--small" data-flow="jobboard" aria-hidden="true"></div>
+        <p>A job board that connects applicants with employers. Companies post roles and manage their own
+          profile, applicants upload a résumé and track where they stand, and both sides get an
+          email whenever an application changes status.</p>
         <ul class="tag-row tag-row--small">
-          <li>Flutter</li><li>Firebase</li><li>Material 3</li><li>Charts &amp; analytics</li>
+          <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Auth</li>
         </ul>
-        <a href="https://play.google.com/store/apps/details?id=com.app.subsentry&pcampaignid=web_share" target="_blank" rel="noopener">Live on Google Play ↗</a>
+        <a href="https://github.com/ghusharibdev/Job-Board-Platform" target="_blank" rel="noopener">GitHub ↗</a>
+      </article>
+
+      <article class="work-card">
+        <h4>University Department Site</h4>
+        <div class="flow flow--small" data-flow="department" aria-hidden="true"></div>
+        <p>A fully automated deployment pipeline. Pushing code triggers GitHub Actions to build an
+          Nginx Docker image, push it to the GitHub Container Registry, and deploy it to
+          multi-environment targets.</p>
+        <ul class="tag-row tag-row--small">
+          <li>GitHub Actions</li><li>Docker</li><li>GHCR</li><li>Nginx</li>
+        </ul>
+        <a href="https://github.com/ghusharibdev/university-dept-site" target="_blank" rel="noopener">View on GitHub ↗</a>
       </article>
 
       <article class="work-card">
@@ -428,18 +440,6 @@
           <li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li>
         </ul>
         <a href="https://github.com/ghusharibdev/SpendWise-API" target="_blank" rel="noopener">GitHub ↗</a>
-      </article>
-
-      <article class="work-card">
-        <h4>Job Board Platform</h4>
-        <div class="flow flow--small" data-flow="jobboard" aria-hidden="true"></div>
-        <p>A job board that connects applicants with employers. Companies post roles and manage their own
-          profile, applicants upload a résumé and track where they stand, and both sides get an
-          email whenever an application changes status.</p>
-        <ul class="tag-row tag-row--small">
-          <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Auth</li>
-        </ul>
-        <a href="https://github.com/ghusharibdev/Job-Board-Platform" target="_blank" rel="noopener">GitHub ↗</a>
       </article>
 
       <article class="work-card">
