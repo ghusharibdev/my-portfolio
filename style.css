@@ -856,6 +856,7 @@ main > section + section{ border-top: 1px solid var(--line); }
   padding-top: 14px;
   border-top: 1px solid var(--line);
 }
+.feature-actions{ display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .feature-link{
   display: inline-flex;
   align-items: center;
